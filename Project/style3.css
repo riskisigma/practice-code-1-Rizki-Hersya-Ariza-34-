@@ -1,0 +1,31 @@
+.gray{
+    background-color: gray;
+    height: 100px;
+    border-radius: 10px;
+}
+
+body{
+    height: 400dvh;
+}
+
+.kotak{
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 40px;
+}
+
+
+.sticky{
+    position: sticky;
+    width: 100%;
+    top: 0;
+}
+
+p{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}

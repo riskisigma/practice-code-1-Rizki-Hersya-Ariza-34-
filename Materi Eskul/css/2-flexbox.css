@@ -1,0 +1,40 @@
+/* Flexbox */
+
+.item{
+    width: 500px;
+    height: 100px;
+    background-color: rgb(90, 90, 90);
+    background: linear-gradient(90px gray);
+    text-align: center;
+    line-height: 100px;
+    margin-left: 10px;
+    border-radius: 20px;
+}
+
+.container {
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    flex-wrap: row;
+    flex-flow: nowrap;
+    justify-content: center;
+    align-items: stretch;
+    transition: transform 0.3s
+}
+
+.container :hover{
+    transform: perspective(10px);
+}
+
+/* Flex container */
+/* Flex Wrap */
+
+/* justify content 
+1. center
+2. flex-start
+3. flex-end
+4. space-between
+5. space-around
+6. space-evenly
+
+*/

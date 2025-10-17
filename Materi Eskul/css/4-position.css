@@ -1,0 +1,67 @@
+.kotak{
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+    line-height: 100px;
+    text-align: center;
+    font-size: 40px;
+}
+
+body{
+    height: 400dvh;
+}
+
+.container{
+    border: 5px solid black;
+
+}
+
+.salmon{
+    background-color: salmon;
+}
+
+.cyan{
+    background-color: cyan;
+}
+
+.gold{
+    background-color: gold;
+}
+
+.green{
+    background-color: green;
+}
+
+.gray{
+    background-color: gray;
+}
+
+.static{
+    position: static;
+}
+
+.relative{
+    position: relative;
+    z-index: 2;
+    bottom: 20px;
+    left: 50px;
+}
+
+.absolute{
+    position: absolute;
+    left: 80px;
+    bottom: 20px;
+    z-index: 1;
+}
+
+.fixed{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}
+
+.sticky{
+    position: sticky;
+    width: 100%;
+    top: 0;
+}

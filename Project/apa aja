@@ -1,0 +1,39 @@
+    <div class="SocialMedia">
+        <h2>Social Media</h2></div>
+    <a href="https://instagram.com/riskigma" target="_blank">
+        <img src="../instagram-vector-social-media-icon-7-june-2021-bangkok-thailand.png" alt="Instagram" style="width: 32px;height: 32px;">
+    </a>
+    <a href="https://facebook.com/riskigma" target="_blank">
+        <img src="../150897973_10462343.png" alt="Facebook" style="width: 32px;height: 32px;">
+    </a>
+    <a href="https://tiktok.com/@riskigma" target="_blank">
+        <img src="../150898223_10464230.png" alt="TikTok" style="width: 32px;height: 32px;">
+    </a>
+
+
+    .container a{
+    margin-top: 25px;
+    margin-bottom: 50px;
+    margin-left: -245px;
+    display: flex;
+    justify-content: left;
+}
+
+.container a img{
+    display: block;
+    margin-top: -99px;
+    margin-bottom: -150px;
+    margin-left: 400px;
+    margin-right: 10px;
+}
+
+li{
+    background-color: antiquewhite;
+    border-radius: 30px;
+    box-shadow: 10px 10px 5px grey;
+    padding: 15px;
+    margin-top: 0px;
+    list-style: none;
+    margin-right: 170px;
+    color: rgb(70, 70, 70);
+}
