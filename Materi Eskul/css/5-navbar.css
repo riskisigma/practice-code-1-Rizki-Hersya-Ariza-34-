@@ -1,0 +1,52 @@
+body {
+    font-family: "Noto Sans Bhaiksuki";
+    background: black;
+    height: 200dvh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    background-color: white;
+    color: black;
+    position: sticky;
+    left: 0;
+    right: 0;
+    top: 0;
+}
+
+header .navigation {
+    display: flex;
+    flex-direction: row;
+}
+
+header .navigation nav ul {
+    display: flex;
+    gap: 10px;
+}
+
+header .navigation  nav ul li {
+    list-style: none;
+}
+
+header .navigation nav ul li a {
+    color: inherit;
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 14px;
+}
+
+header button {
+    background-color: black;
+    color: white;
+    width: 70px;
+    height: 35px;
+    border-radius: 360px;
+}

@@ -1,0 +1,5 @@
+/* deklarasi variable js
+var
+let
+const
+*/

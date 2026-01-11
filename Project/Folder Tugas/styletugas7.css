@@ -1,0 +1,306 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(240, 240, 240);
+}
+
+header nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(255, 255, 255);
+    position: fixed;
+    height: 8rem;
+    width: 100%;
+}
+
+
+header nav img{
+    width: 125px;
+    
+}
+
+header nav .navigasi{
+    display: flex;
+    justify-content: center;
+}
+
+header nav .navigasi .linkbar{
+    display: flex;
+    gap: 30px;
+    font-size: 30px;
+    text-decoration: none;
+    list-style: none;
+    margin: 50px;
+}
+
+header nav .btn_nav{
+    height: 100px;
+    margin: 45px;
+}
+
+header nav .btn_nav .cari{
+    padding: 15px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(240, 240, 240);
+}
+
+header nav .btn_nav .btnpaket{
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 15px;
+    border-radius:  10px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+header nav .btn_nav .login{
+    border: none;
+    border-radius: 40px;
+    padding: 15px;
+    background-color: whitegit;
+}
+
+header nav .btn_nav .signup{
+    border: none;
+    border-radius: 20px;
+    padding: 15px;
+    background-color: orange;
+}
+
+
+.list ul{
+    display: flex;
+    justify-content: center;
+    padding: 10rem;
+    gap: 30px;
+    list-style: none;
+}
+
+.badan{
+    display: flex;
+    margin: 40px;
+    margin-top: 30px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 40px;
+}
+
+.badan .content_about{
+    margin: 10px
+}
+
+.badan .content_about .about{
+    margin:40px;
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.badan .content_about .btnabout{
+    display: flex;
+    align-items: flex-start;
+    margin: 50px;
+    font-size: 30px; 
+    padding: 15px;
+    border: none;
+    gap: 20px   ;
+}
+
+.badan .content_about .btnabout .b1{
+    border: solid 2px orange;
+    padding: 20px;
+    border-radius: 40px;
+    background-color: orange;
+    font-size: medium;
+}
+
+.badan .content_about .btnabout .b2{
+    border: solid 2px orange;
+    padding: 20px;
+    border-radius: 40px;
+    background-color: white;
+    font-size: medium;
+}
+
+.b1:hover{
+    cursor: pointer;
+    background-color: rgb(255, 166, 0);
+    color: rgb(0, 0, 0);
+}
+.b2:hover{
+    cursor: pointer;
+    background-color: rgb(255, 166, 0);
+    color: rgb(0, 0, 0);
+}
+
+.badan .img{
+    margin: 50px;
+    margin-right: 100px;
+    border: none;
+    border-radius: 40px;
+
+}
+
+.list2{
+    display: flex;
+    margin: 40px;
+    border: none;
+    border-radius: 40px;
+    justify-content: center;
+    background-color: rgb(255, 255, 255);
+}
+
+.list2 .btnlist2{
+    margin: 10px;
+    display: flex;
+}
+
+.list2 .btnlist2 .btn3{
+    display: grid;;
+    margin: 100px;
+}
+
+.list2 .btnlist2 .btn3 .utbk{
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+}
+.list2 .btnlist2 .btn3 .basic{
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+}
+.list2 .btnlist2 .btn3 .ujian{
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+}
+
+.list2 .btnlist2 .btn4{
+    display: grid;
+    margin: 100px;
+}
+
+.list2 .btnlist2 .btn4 .tka{
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+}
+.list2 .btnlist2 .btn4 .sma{
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+}
+.list2 .btnlist2 .btn4 .smp{
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+}
+.list2 .btnlist2 .btn4 .sd{
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+}
+
+.content{
+    margin: 40px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 40px;
+}
+
+.content .prgrf{
+    margin: 40px;
+    text-align: center;
+    font-size: 25px;
+}
+
+.content .card {
+    margin: 40px;
+    display: flex;
+}
+
+.content .card .card1{
+    margin: 30px;
+    background-color: aliceblue;
+    border-radius: 40px;
+}
+
+.content .card .card2{
+    margin: 30px;
+    background-color: aliceblue;
+    border-radius: 40px;
+}
+
+.content .card .card3{
+    margin: 30px;
+    background-color: aliceblue;
+    border-radius: 40px;
+}
+
+.card .contentcard1{
+    margin: 40px;
+}
+
+.card .videocard1{
+    margin: 40px;
+}
+
+.card .contentcard2{
+    margin: 40px;
+}
+
+.card .videocard2{
+    margin: 40px;
+}
+
+.card .contentcard3{
+    margin: 40px;
+}
+
+.card .videocard3{
+    margin: 40px;
+}
+
+.ulist{
+    display: grid;
+    margin: 40px;
+    background-color: white;
+    border-radius: 40px;
+}
+
+.ulist ul{
+    list-style: none;
+}
+
+.ulist ul li{
+    margin: 40px;
+}
+
+.ulist .g1 ul .li1{
+    font-size: 20px;    
+}
+.ulist .g1 ul .li2{
+    font-size: 20px;    
+}
+.ulist .g1 ul .li3{
+    font-size: 20px;    
+}
+.ulist .g2 ul .li4{
+    font-size: 20px;    
+}
+.ulist .g2 ul .li5{
+    font-size: 20px;    
+}
+
+footer{
+    margin: 40px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+

@@ -1,0 +1,42 @@
+.kotak {
+    height: 200px;
+    background-color: salmon;
+    margin: 0 100px;
+    text-align: right;
+    color: white;
+    font-size: 35px;
+}
+
+p{
+    display: none;
+}
+
+@media (min-width: 768px){
+    .kotak{
+        background-color: lightblue;
+        margin: 0 50px;
+        text-align: center;
+        color: black;
+    }
+    button{
+        display: none;
+    }
+    p{
+        display: block;
+    }
+}
+
+@media (min-width: 1024px){
+    .kotak{
+        background-color: lightgreen;
+        margin: 0 10px;
+        text-align: left;
+        color: black;
+    }
+    button{
+        display: none;
+    }
+    p{
+        display: block;
+    }
+}

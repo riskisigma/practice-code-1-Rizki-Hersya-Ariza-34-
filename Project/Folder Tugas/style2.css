@@ -1,4 +1,4 @@
-/* badan kode */
+/* body kode */
 body {
   margin: 0;
   padding: 0;
@@ -10,7 +10,7 @@ h1 {
   margin-bottom: 10px;
 }
 
-/* container card 1 */
+/* container card */
 .course-grid {
   display: flex;
   flex-wrap: wrap;

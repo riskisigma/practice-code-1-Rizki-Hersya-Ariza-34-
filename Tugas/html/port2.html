@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rizki — Profile</title>
+  <meta name="description" content="Portfolio pribadi — simple, elegan, dan interaktif." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/port2.css" />
+</head>
+<body>
+  <div class="page-transition" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#home" aria-label="Rizki">Rizki.</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#skills">Skill</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#contact">Kontak</a></li>
+        <li>
+          <button class="theme-toggle" aria-label="Toggle theme">
+            <span class="sun">☀️</span><span class="moon">🌙</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero reveal">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="hero-avatar" aria-hidden="true">
+          <!-- Optional: <img src="avatar.jpg" alt="Foto Rizki"> -->
+          <div class="avatar-fallback">RZ</div>
+        </div>
+        <h1 class="hero-title">
+          Simple, elegan, dan hidup.
+        </h1>
+        <p class="hero-subtitle">
+          Saya Rizki — desainer dan developer yang suka bikin UI bersih, nggak membosankan,
+          dengan animasi halus yang terasa premium.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">Lihat Proyek</a>
+          <a href="#contact" class="btn ghost">Hubungi Saya</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <div class="section-head">
+        <h2>Tentang saya</h2>
+        <p>Fokus pada modular design, aksesibilitas, dan detail yang rapi.</p>
+      </div>
+      <div class="about-grid">
+        <div class="card">
+          <h3>Filosofi desain</h3>
+          <p>Minimalis, tapi ada karakter: kontras jelas, spacing lega, tipografi tegas.</p>
+        </div>
+        <div class="card">
+          <h3>Keahlian inti</h3>
+          <ul class="tags">
+            <li>HTML Semantik</li>
+            <li>CSS Modern</li>
+            <li>Animasi UI</li>
+            <li>Responsive Grid</li>
+            <li>IntersectionObserver</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Nilai kerja</h3>
+          <p>Iteratif, modular, dan performa dulu — visual menyusul secara tepat.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <div class="section-head">
+        <h2>Skill</h2>
+        <p>Tooling secukupnya, yang penting rapi dan scalable.</p>
+      </div>
+      <div class="skills-bars">
+        <div class="bar"><span>HTML/CSS</span><div style="--val:92%"></div></div>
+        <div class="bar"><span>UI/Animasi</span><div style="--val:88%"></div></div>
+        <div class="bar"><span>JavaScript</span><div style="--val:75%"></div></div>
+        <div class="bar"><span>Responsiveness</span><div style="--val:90%"></div></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <div class="section-head">
+        <h2>Proyek pilihan</h2>
+        <p>Elegan, responsif, dan terasa halus saat digunakan.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-media"></div>
+          <div class="project-content">
+            <h3>Portfolio Modular</h3>
+            <p>Struktur komponen dengan dark mode dan animasi stagger.</p>
+            <a href="#" class="link">Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-media"></div>
+          <div class="project-content">
+            <h3>UI Effects Lab</h3>
+            <p>Kumpulan efek hover dan micro-interactions siap pakai.</p>
+            <a href="#" class="link">Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-media"></div>
+          <div class="project-content">
+            <h3>Landing Minimal</h3>
+            <p>Hero parallax subtle dengan CTA tegas.</p>
+            <a href="#" class="link">Demo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="section-head">
+        <h2>Kontak</h2>
+        <p>Terbuka untuk kolaborasi dan proyek freelance.</p>
+      </div>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <label>Nama
+            <input type="text" name="name" placeholder="Nama lengkap" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" placeholder="email@contoh.com" required>
+          </label>
+        </div>
+        <label>Pesan
+          <textarea name="message" rows="5" placeholder="Ceritakan kebutuhan kamu..." required></textarea>
+        </label>
+        <button class="btn primary" type="submit">Kirim</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2026 Rizki — Dibuat dengan hati dan detail.</small>
+  </footer>
+
+  <script src="../js/port2.js"></script>
+</body>
+</html>

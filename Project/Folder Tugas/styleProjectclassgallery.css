@@ -1,0 +1,81 @@
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  transform: translateY(-100%);
+  transition: transform 0.5s ease;
+  z-index: 999;
+}
+
+.navbar.show {
+  transform: translateY(0);
+}
+
+.nav-logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: opacity 0.5s ease;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-menu a {
+  color: #eee;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-menu a:hover {
+  color: #4ea1ff;
+}
+
+#tentang{
+  background-color: #ffffff;
+  border-radius: 20px;
+  margin: 10px;
+}
+
+/* Gallery Section */
+.scroll-gallery {
+  overflow: hidden;
+  width: 100%;
+  background: #f5f7fa;
+  padding: 20px 0;
+}
+
+.scroll-track {
+  display: flex;
+  gap: 15px;
+  animation: scroll-left 30s linear infinite;
+}
+
+.scroll-track img {
+  flex: 0 0 auto;
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.scroll-track img:hover {
+  transform: scale(1.05);
+}
+
+/* Animasi geser otomatis */
+@keyframes scroll-left {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}

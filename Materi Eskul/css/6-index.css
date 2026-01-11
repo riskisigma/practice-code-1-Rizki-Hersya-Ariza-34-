@@ -1,0 +1,69 @@
+/*
+    KEYWORD
+    max-height              > Tinggi maksimal viewport
+    min-height              > Tinggi minimal viewport
+    height                  > Tinggi viewport (termasuk scrollbar)
+    max-width               > Lebar maksimum
+    min-width               > Lebar minimum
+    width                   > Lebar viewport (termasuk scrollbar)
+    orientation             > Landscape / Portrait
+    resolution              > Resolusi Layar
+    prefers-color-scheme    > Skema Warna (Light/Dark)
+*/
+/*
+
+buat web profil kalian jadi responsif
+
+
+*/
+/*
+@media (key-word: value){
+    selector{
+        property:value;
+    }
+}
+*/
+
+
+nav {
+    background-color: pink;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+nav a {
+    padding: 0.5rem;
+}
+
+.img-container img {
+    height: 30rem;
+    width: 30rem;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 480px){
+    nav{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media (max-height: 700px){
+    .img-container{
+        flex-direction: row;
+        display: flex;
+    }
+}
+
+
+
+
+
+
+
+
+
